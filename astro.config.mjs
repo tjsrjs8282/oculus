@@ -25,6 +25,8 @@ export default defineConfig({
       styleDirective: { resources: ["'self'", "'unsafe-inline'"] },
     },
   },
+  // 마크다운은 쓰지 않는다. 켜 두면 빌드 때마다 위 정책을 끄라는 경고가 나와서 끈다.
+  markdown: { syntaxHighlight: false },
   integrations: [
     sitemap({
       // 레거시 주소는 새 페이지로 리다이렉트만 하므로 사이트맵에서 뺀다.
