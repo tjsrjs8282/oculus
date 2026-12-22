@@ -62,7 +62,7 @@ src/
 ├─ assets/        gen/(생성 이미지) · legacy/(2020년 이미지) · fonts/(서브셋)
 ├─ components/    Header, Footer, ProductCard, GameCard, Rail, VideoDialog …
 ├─ data/          products · games · timeline · news · pcvr · setup  ← 제품·콘텐츠는 여기만 고치면 된다
-├─ layouts/       BaseLayout(SEO·OG·폰트 프리로드) · RedirectLayout
+├─ layouts/       BaseLayout(SEO·OG·구조화 데이터·폰트 프리로드) · RedirectLayout
 ├─ pages/         페이지 = 파일 (build.format: 'file' 로 *.html 주소 유지)
 ├─ scripts/       site.ts (헤더·메뉴·등장 효과·영상·카운터·뉴스레터)
 └─ styles/        global.css (디자인 토큰 · 기본 스타일)
@@ -74,6 +74,10 @@ src/
 
 `.github/workflows/deploy.yml`이 `master`에 push될 때마다 빌드해서 GitHub Pages에 올립니다.
 처음 한 번은 저장소 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 바꿔야 합니다. (2020년 버전은 `master` 브랜치 루트를 그대로 배포하는 방식이었습니다.)
+
+Vercel에 연결해 두면 `vercel.json`이 `/oculus/`로 시작하는 주소를 빌드 결과에 이어 줘서 사본도 그대로 열립니다. 어디서 열든 검색엔진에 알리는 대표 주소(canonical)는 위의 GitHub Pages 주소 하나입니다.
+
+보안 정책(CSP)은 `astro.config.mjs`의 `security.csp` 한 곳입니다. 새 외부 주소(영상·폰트·API)를 쓰면 거기에 더해야 합니다. `npm run dev`에는 적용되지 않으니 `npm run build && npm run preview`로 확인하세요.
 
 ## 콘텐츠 출처와 크레딧
 
