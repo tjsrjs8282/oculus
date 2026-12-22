@@ -104,6 +104,8 @@ const sizes =
     position: relative;
     isolation: isolate;
     display: grid;
+    /* 이미지 최대 폭이 칸을 밀어내 가격 단위와 버튼이 잘리지 않게 */
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
     border: 1px solid var(--c-border);
@@ -301,7 +303,7 @@ const sizes =
 
   @media (max-width: 900px) {
     .product--feature {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

@@ -134,7 +134,7 @@
   --c-border-2: rgb(10 12 20 / 0.16);
   --c-text: #0b0c10;
   --c-text-2: #4a5061;
-  --c-text-3: #6f7587;
+  --c-text-3: #636a7b;
   background: var(--c-bg);
   color: var(--c-text);
 }
@@ -362,6 +362,7 @@ main:focus {
 }
 
 .btn--sm {
+  position: relative;
   min-block-size: 38px;
   padding: 0.6em 1.05em;
   font-size: var(--fs-xs);
@@ -396,11 +397,22 @@ main:focus {
 }
 
 .link-arrow {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.35em;
   font-weight: 600;
   color: var(--c-text);
+}
+
+/* 보이는 크기는 그대로 두고 누를 수 있는 자리만 44px 이상으로 넓힌다. */
+.btn--sm::after,
+.link-arrow::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto;
+  block-size: 46px;
+  translate: 0 -50%;
 }
 
 .link-arrow svg {

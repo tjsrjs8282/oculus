@@ -316,6 +316,13 @@ const total = setupSteps.length;
     cursor: pointer;
   }
 
+  /* 체크 칸은 32px 그대로, 누를 수 있는 자리는 48px */
+  .step__check::after {
+    content: '';
+    position: absolute;
+    inset: -8px;
+  }
+
   .step__box {
     display: grid;
     place-items: center;
