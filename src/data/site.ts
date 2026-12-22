@@ -1,8 +1,10 @@
 export const site = {
   name: 'oculus',
-  title: 'Oculus — Meta Quest 3 · 3S',
+  /** 공유 미리보기·검색 결과에서 공식 사이트로 오해하지 않도록 쓰는 전체 이름 */
+  fullName: 'oculus 비공식 팬 사이트',
+  title: '메타 퀘스트 3·3S 비교와 설정 안내 | oculus 비공식 팬 사이트',
   description:
-    '풀 컬러 혼합현실의 Meta Quest 3·3S와 게임, PC VR 연결, 설정 가이드를 한곳에서 만나보세요. (비공식 팬 사이트)',
+    '메타 퀘스트(Meta Quest) 3와 3S의 사양·가격 비교, 추천 게임, PC VR 연결, 첫 설정 7단계를 한곳에 모은 비공식 팬 사이트예요.',
   repo: 'https://github.com/tjsrjs8282/oculus',
   author: 'tjsrjs8282',
   /** 가격·사양·뉴스를 마지막으로 확인한 시점 */
